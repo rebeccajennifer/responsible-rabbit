@@ -27,11 +27,17 @@ This file is used to generate a PDF using the VS Code extension
 
 is unique to this extension, so this file might not render correctly
 using other platforms.
+
+<!----------------------------------------------------------------------
+DESCRIPTION
+------------------------------------------------------------------------
+Contains tables used to track consumed media.
+
 <!--------------------------------------------------------------------->
 
-<link rel="stylesheet" href="../../../css/flux-bunny-text-md.css">
-<link rel="stylesheet" href="../../../css/flux-bunny-text-md-half-sheet.css">
-<link rel="stylesheet" href="../../../css/flux-bunny-table-write-in.css">
+<link rel="stylesheet" href="../../css/flux-bunny-text-md.css">
+<link rel="stylesheet" href="../../css/flux-bunny-text-md-half-sheet.css">
+<link rel="stylesheet" href="../../css/flux-bunny-table-write-in.css">
 
 <style>
   /* last-child returns the last instance of the td */
